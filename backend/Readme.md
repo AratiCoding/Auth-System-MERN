@@ -1,4 +1,4 @@
-
+## Run above commands in backend terminal
 
 ```javascript
 npm install bcryptjs jsonwebtoken crypto nodemailer express-rate-limit
